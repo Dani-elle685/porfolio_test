@@ -1,69 +1,91 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="relative flex min-h-screen overflow-hidden bg-black text-white">
+      {/* Background glow effects */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute left-[-10%] top-[-10%] h-[500px] w-[500px] rounded-full bg-purple-600/30 blur-[140px] animate-pulse" />
+
+        <div className="absolute bottom-[-15%] right-[-10%] h-[550px] w-[550px] rounded-full bg-blue-500/20 blur-[150px] animate-pulse" />
+
+        <div className="absolute left-1/2 top-1/2 h-[350px] w-[350px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-pink-500/10 blur-[120px]" />
+      </div>
+
+      {/* Grid background */}
+      <div
+        className="absolute inset-0 opacity-[0.06]"
+        style={{
+          backgroundImage: `
+            linear-gradient(to right, white 1px, transparent 1px),
+            linear-gradient(to bottom, white 1px, transparent 1px)
+          `,
+          backgroundSize: "60px 60px",
+        }}
+      />
+
+      {/* Main content */}
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center px-6 py-20 text-center">
+        {/* Status badge */}
+        <div className="mb-8 animate-[fadeIn_1s_ease-out]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-5 py-2 backdrop-blur-xl">
+            <span className="relative flex h-2.5 w-2.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-400" />
+            </span>
+
+            <span className="text-sm font-medium tracking-wide text-zinc-300">
+              Something exciting is coming
+            </span>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Heading */}
+        <h1 className="max-w-5xl text-6xl font-black tracking-[-0.05em] sm:text-7xl md:text-8xl lg:text-[110px]">
+          <span className="block text-white">COMING</span>
+
+          <span className="block bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent">
+            SOON.
+          </span>
+        </h1>
+
+        {/* Description */}
+        <p className="mt-8 max-w-2xl text-base leading-7 text-zinc-400 sm:text-lg md:text-xl">
+          We&apos;re building something new, bold, and exciting.
+          Our new experience is almost ready.
+        </p>
+
+        {/* Email section */}
+        <div className="mt-10 flex w-full max-w-lg flex-col gap-3 sm:flex-row">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            className="h-14 flex-1 rounded-2xl border border-white/10 bg-white/5 px-5 text-sm text-white outline-none backdrop-blur-xl transition placeholder:text-zinc-500 focus:border-purple-400/50 focus:bg-white/10"
+          />
+
+          <button className="group h-14 rounded-2xl bg-white px-7 text-sm font-semibold text-black transition-all duration-300 hover:scale-[1.03] hover:bg-zinc-200 active:scale-[0.98]">
+            Notify Me
+            <span className="ml-2 inline-block transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </button>
         </div>
-      </main>
-    </div>
+
+        <p className="mt-4 text-xs text-zinc-600">
+          Be the first to know when we launch.
+        </p>
+
+        {/* Bottom animated indicator */}
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2">
+          <div className="flex flex-col items-center gap-3">
+            <span className="text-[10px] uppercase tracking-[0.3em] text-zinc-600">
+              Stay tuned
+            </span>
+
+            <div className="flex h-10 w-6 justify-center rounded-full border border-white/20 pt-2">
+              <div className="h-1.5 w-1.5 animate-bounce rounded-full bg-white" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
   );
 }
