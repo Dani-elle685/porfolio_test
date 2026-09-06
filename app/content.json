@@ -1,0 +1,333 @@
+{
+  "tagline": "Data. Evidence. People. Impact.",
+  "roles": "Data Scientist | Researcher | Educator | Career Coach",
+  "intro": "I use data science and research to generate evidence, strengthen systems, build skills, and contribute to more resilient, inclusive, and sustainable communities.",
+  "profile": [
+    "I am a data scientist and researcher interested in using data to understand real-world problems and generate evidence that can inform better decisions. My work focuses particularly on health systems strengthening, climate and health, education, and gender equity.",
+    "I work across the data lifecycle: from designing data collection and extraction tools to managing, integrating, analysing, and translating data into actionable insights. I currently work with routine household- and health facility-level data to support research and improve the use of evidence for local health service delivery and decision-making.",
+    "I am also an educator and career coach. I have developed a diploma-level data science curriculum, led practical data training, and supported 300+ young people through mentorship, coaching, and career development.",
+    "Writing is an important part of how I work and think. I enjoy turning complex research and technical ideas into clear, useful communication for different audiences.",
+    "I hold a Master's degree in Data Science and Artificial Intelligence and a Bachelor's degree in Biochemistry."
+  ],
+  "intersections": [
+    {
+      "title": "Data Science & Research",
+      "description": "Turning complex data into credible and useful evidence."
+    },
+    {
+      "title": "Health & Sustainable Development",
+      "description": "Applying evidence to health, climate, education, and gender challenges."
+    },
+    {
+      "title": "Learning & Capacity Building",
+      "description": "Making data and research skills practical and accessible."
+    },
+    {
+      "title": "Careers & Mentorship",
+      "description": "Helping people build skills, communicate their value, and pursue opportunities."
+    }
+  ],
+  "impact": [
+    {
+      "title": "300+",
+      "description": " Young people supported"
+    },
+    {
+      "title": "1500+",
+      "description": " People trained"
+    },
+    {
+      "title": "30+",
+      "description": " Talks & presentations"
+    }
+  ],
+  "trainingFormats": [
+    {
+      "title": "Classroom Teaching",
+      "description": " Structured academic and curriculum-based learning."
+    },
+    {
+      "title": "Professional Capacity Building",
+      "description": " Practical skills development for professionals and institutional teams."
+    },
+    {
+      "title": "Research Training",
+      "description": " Research methods, data collection, management, analysis, and related skills."
+    },
+    {
+      "title": "Data Science Training",
+      "description": " Applied data science, Python, data management, quality, analysis, and visualisation."
+    },
+    {
+      "title": "Career Development Training",
+      "description": " CVs, LinkedIn, applications, interview preparation, and career readiness."
+    },
+    {
+      "title": "Workshops & Short Courses",
+      "description": " Focused, hands-on learning for specific skills and audiences."
+    }
+  ],
+  "speakingFormats": [
+    {
+      "title": "Conference Presentations",
+      "description": " Research and professional presentations at conferences and scientific meetings."
+    },
+    {
+      "title": "Panel Discussions",
+      "description": " Contributing expertise and perspectives to moderated discussions."
+    },
+    {
+      "title": "Guest Lectures",
+      "description": " Academic and professional sessions for students and other audiences."
+    },
+    {
+      "title": "Workshops & Training Sessions",
+      "description": " Interactive and practical learning engagements."
+    },
+    {
+      "title": "Webinars & Virtual Sessions",
+      "description": " Online knowledge-sharing, training, and professional-development sessions."
+    },
+    {
+      "title": "Moderation & Facilitation",
+      "description": " Guiding discussions, meetings, panels, and collaborative sessions."
+    }
+  ],
+  "research": {
+    "title": "Turning questions into evidence that matters.",
+    "intro": [
+      "My research interests sit at the intersection of data science, public health, and sustainable development. I use data and analytical methods to support research that can strengthen systems, inform decisions, and contribute to better outcomes for communities.",
+      "I am particularly interested in the potential of routinely generated and research data to answer practical questions and bridge the gap between evidence and action."
+    ],
+    "interests": [
+      {
+        "title": "Health Systems & Digital Health",
+        "description": "Using routine and research data to understand and strengthen health services, information systems, and decision-making."
+      },
+      {
+        "title": "Climate & Health",
+        "description": "Exploring how data can help understand climate-related health risks, vulnerability, and resilience."
+      },
+      {
+        "title": "Education & Skills Development",
+        "description": "Examining learning, skills, employability, and approaches to building practical capabilities."
+      },
+      {
+        "title": "Gender Equity & Inclusion",
+        "description": "Using evidence to understand disparities and contribute to more inclusive programmes, systems, and opportunities."
+      }
+    ],
+    "capabilities": [
+      "Study Design",
+      "Data Collection",
+      "Data Management",
+      "Data Quality",
+      "Quantitative & Qualitative Analysis",
+      "Data Integration",
+      "Interpretation",
+      "Scientific Writing"
+    ],
+    "experienceIntro": "My research work combines data science, field research, and applied analysis to generate evidence for real-world questions. My experience includes working with both primary and routinely generated data across different research and implementation settings.",
+    "experience": [
+      {
+        "title": "Routine Health Data & Health Systems",
+        "description": "Working with household- and facility-level data to understand service delivery, assess data quality, identify patterns and gaps, and generate evidence that can support local health planning and decision-making."
+      },
+      {
+        "title": "Multi-Site Research & Data Collection",
+        "description": "Leading and supporting data collection across multiple study sites, including development of data collection tools, field-team coordination, data quality assurance, methodological consistency, and adherence to research and ethical requirements."
+      },
+      {
+        "title": "Data Science for Research",
+        "description": "Applying data management, integration, statistical analysis, and other data science approaches to prepare research datasets, investigate research questions, interpret findings, and support evidence generation."
+      },
+      {
+        "title": "Digital Health & Decision Support",
+        "description": "Exploring how routine health information and digital data systems can be better integrated, analysed, and translated into useful information for health-system planning and decision-making."
+      }
+    ],
+    "outputsIntro": "My research contributions span different stages of the evidence-generation process—from data and analysis to scientific communication and dissemination.",
+    "outputs": [
+      {
+        "title": "Peer-Reviewed Research",
+        "description": "Contributing to research manuscripts and publications that translate analytical findings into evidence for academic, policy, and practice audiences."
+      },
+      {
+        "title": "Conference Papers & Abstracts",
+        "description": "Developing and contributing to abstracts, posters, oral presentations, and other research outputs for scientific and professional conferences."
+      },
+      {
+        "title": "Research & Technical Reports",
+        "description": "Contributing analytical findings, interpretation, and technical writing to research reports, study outputs, and other evidence products."
+      },
+      {
+        "title": "Research Communication",
+        "description": "Translating technical and research findings into clear summaries, presentations, briefs, and other accessible formats for researchers, practitioners, decision-makers, and wider audiences."
+      }
+    ]
+  },
+  "training": {
+    "title": "From data to insight. From knowledge to capability.",
+    "intro": "I work across the data lifecycle to transform complex information into reliable evidence for research and decision-making. I also design learning experiences that help others build the practical skills to work confidently with data.",
+    "services": [
+      {
+        "title": "Data Collection & Extraction",
+        "description": "Designing fit-for-purpose tools and approaches for research and routine data."
+      },
+      {
+        "title": "Data Management & Quality",
+        "description": "Cleaning, validating, harmonising, and preparing data for reliable analysis."
+      },
+      {
+        "title": "Data Integration & Analysis",
+        "description": "Connecting multiple data sources and applying appropriate analytical methods to answer meaningful questions."
+      },
+      {
+        "title": "Visualisation & Decision Support",
+        "description": "Turning analysis into understandable insights, indicators, visualisations, and decision-support products."
+      }
+    ],
+    "teaching": [
+      "I developed a comprehensive diploma-level Data Science curriculum and have designed and facilitated practical training for learners and professionals.",
+      "My teaching emphasises learning by doing; connecting technical concepts to datasets, problems, and decisions people encounter in real settings."
+    ],
+    "areas": [
+      "Applied Data Science",
+      "Python for Data Analysis",
+      "Data Management & Quality",
+      "Data Visualisation",
+      "Research Data Management",
+      "Health Data Analytics",
+      "Research Methods",
+      "Scientific & Technical Communication"
+    ]
+  },
+  "coaching": {
+    "title": "Building careers with clarity, confidence, and intention.",
+    "intro": [
+      "I support students, graduates, and professionals to better understand their strengths, communicate their value, and approach career opportunities strategically.",
+      "Whether you are starting out, preparing for an opportunity, strengthening your professional profile, or considering your next move, I provide practical and personalised support."
+    ],
+    "services": [
+      {
+        "title": "CV & Cover Letters",
+        "description": "Developing clear, targeted applications that communicate your experience, skills, and achievements."
+      },
+      {
+        "title": "LinkedIn & Professional Profiles",
+        "description": "Positioning your experience and professional story clearly and effectively."
+      },
+      {
+        "title": "Interview Preparation",
+        "description": "Structured preparation, practice, feedback, and strategies for communicating confidently."
+      },
+      {
+        "title": "Career Strategy",
+        "description": "Clarifying goals, identifying opportunities, and planning practical next steps."
+      },
+      {
+        "title": "Individual Coaching",
+        "description": "One-to-one support tailored to your career and professional development needs."
+      },
+      {
+        "title": "Group Coaching & Training",
+        "description": "Career-development workshops for students, graduates, teams, and professional groups."
+      }
+    ],
+    "impact": "Through mentorship, coaching, training, and personal development, I have supported more than 300 young people as they navigate education, employment, and the early stages of their careers."
+  },
+  "speaking": {
+    "title": "Ideas become more valuable when we share them.",
+    "intro": "I speak and facilitate conversations around data science, research, education, and careers, drawing on my experience working with data, researchers, learners, professionals, and communities.",
+    "areas": [
+      "Data Science for Social Impact",
+      "From Data to Decisions",
+      "Building Practical Data Skills",
+      "Youth, Skills & Employability"
+    ]
+  },
+  "recognition": {
+    "intro": "My academic and professional journey has been shaped by scholarships, fellowships, and other opportunities that have enabled me to learn, contribute, and grow.",
+    "categories": [
+      "Fellowships",
+      "Scholarships",
+      "Awards & Recognition"
+    ]
+  },
+  "writing": {
+    "title": "Exploring ideas through words.",
+    "intro": [
+      "I enjoy writing about the questions and experiences that shape my work: from data and research to health, education, careers, and development.",
+      "My writing aims to make complex ideas clearer, connect evidence with everyday realities, and occasionally simply reflect on what I am learning along the way."
+    ]
+  },
+  "work": {
+    "title": "Let's turn ideas, data, and potential into meaningful action.",
+    "intro": "I work with researchers, organisations, institutions, teams, and individuals across data, research, learning, and career development.",
+    "organisations": [
+      {
+        "title": "Data & Analytics",
+        "description": "Data management, integration, analysis, visualisation, and decision support."
+      },
+      {
+        "title": "Research Support",
+        "description": "Research design, data collection, quality assurance, analysis, interpretation, and research communication."
+      },
+      {
+        "title": "Training & Capacity Building",
+        "description": "Data science, research, health data, and tailored institutional training."
+      },
+      {
+        "title": "Curriculum Development",
+        "description": "Designing practical, structured, and context-relevant learning programmes."
+      },
+      {
+        "title": "Writing & Communication",
+        "description": "Research, scientific, technical, and professional writing support."
+      },
+      {
+        "title": "Speaking & Facilitation",
+        "description": "Talks, panels, workshops, lectures, moderation, and facilitated sessions."
+      }
+    ],
+    "individuals": [
+      "Career Coaching",
+      "CV & Cover Letter Support",
+      "LinkedIn & Professional Profile Development",
+      "Interview Preparation",
+      "Career Strategy",
+      "Data & Research Skills Development"
+    ]
+  },
+  "trainingSummary": "Training delivered across: Classroom Teaching · Professional Capacity Building · Research Training · Data Science Training · Career Development · Workshops & Short Courses",
+  "speakingSummary": "Speaking engagements across: Conferences · Panels · Guest Lectures · Workshops · Webinars · Moderation & Facilitation",
+  "actions": {
+    "publications": "View Publications & Research Outputs →",
+    "coaching": "Book a Coaching Session →",
+    "speaking": "Speaking Enquiries →",
+    "collaboration": "Discuss a Collaboration →",
+    "session": "Book a Session →"
+  },
+  "footerLinks": [
+    {
+      "label": "LinkedIn",
+      "href": null
+    },
+    {
+      "label": "Google Scholar",
+      "href": null
+    },
+    {
+      "label": "ORCID",
+      "href": null
+    },
+    {
+      "label": "GitHub",
+      "href": null
+    },
+    {
+      "label": "Email",
+      "href": null
+    }
+  ]
+}

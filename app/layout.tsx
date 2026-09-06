@@ -1,29 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Jerusha Otieno",
-  description: "Personal portfolio of Jerusha Otieno",
+  title: "Jerusha Otieno | Data Scientist, Researcher & Educator",
+  description: "Data. Evidence. People. Impact. Explore Jerusha Otieno’s work in data science, research, training, speaking, and career coaching.",
 };
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
-    </html>
-  );
+  return <html lang="en"><body>{children}</body></html>;
 }
